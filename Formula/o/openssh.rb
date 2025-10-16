@@ -6,6 +6,7 @@ class Openssh < Formula
   version "10.2p1"
   sha256 "ccc42c0419937959263fa1dbd16dafc18c56b984c03562d2937ce56a60f798b2"
   license "SSH-OpenSSH"
+  revision 2
 
   livecheck do
     url "https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/"
@@ -13,12 +14,12 @@ class Openssh < Formula
   end
 
   bottle do
-    sha256 arm64_tahoe:   "e959e3ad5d40de117f2fe5bc125dc9e9e3284292132ee3ae83ef6217d2351ec7"
-    sha256 arm64_sequoia: "92e90f40583f0b4babe109254265cf9f83517a374e9ebe596aa7f6f082e16cde"
-    sha256 arm64_sonoma:  "a19ad93e76c623397e1b1fb6ecf522c479496eb5fa05c5581334f987f1002665"
-    sha256 sonoma:        "5391277d1143c40b94c8c08c6041d798cd9adfd368f6a6369caa7b2641e2ddbc"
-    sha256 arm64_linux:   "f45965c2fbb4bcd1b991ef2ec0431d08d350bebf962f802c272878738429b58e"
-    sha256 x86_64_linux:  "135b287fc422f4d90d44aef87490776c9b353f7223f4835961e1566e658b061d"
+    sha256 arm64_tahoe:   "f7cc859066774293dcc465dc1b773c168ac8f05b5c02c9dfb6487451bfdd55e6"
+    sha256 arm64_sequoia: "039f81240e8383a4b24a04dc8518a43f1817e00a5d0771519e055de44f33401b"
+    sha256 arm64_sonoma:  "4c8e87dd933519a112728c586007f8bf851e816aabe5de48b91e8c408ae43efd"
+    sha256 sonoma:        "4d5cab12aede7e756135a91ea798f29ef0bf1c96cbb87a8335961a492d3e6e12"
+    sha256 arm64_linux:   "d8eea8b681811cd98abfe016d208388a8e88066d192ca33f40526a2af6aa093b"
+    sha256 x86_64_linux:  "6db70e5e07c7e350cf3de38d196c3ed48c3308abe05adcc4408c0c1a8cf7cfa7"
   end
 
   # Please don't resubmit the keychain patch option. It will never be accepted.
